@@ -1,9 +1,9 @@
 #!/bin/ksh
 # bootanim: extra start animations for the MIB2 Standard.  Called as: ksh bootanim.sh add|remove   ($i = card)
-#   50 GTI | 50   51 GTI   52 GTD   53 R   54 Welcome to Volkswagen   55 Passat
-# add    puts the six files beside the unit's own ones in /tsd/etc/startanim. No factory file is changed, and the
+#   50 GTI | 50   51 GTI   52 GTD   53 R   54 Welcome to Volkswagen   55 Passat   56 Audi
+# add    puts the seven files beside the unit's own ones in /tsd/etc/startanim. No factory file is changed, and the
 #        screen changes only when 5F long coding byte 18 (counted from 0) is set to one of the new numbers.
-# remove takes the six files away again. Set byte 18 back to its old value and restart twice BEFORE that.
+# remove takes the seven files away again. Set byte 18 back to its old value and restart twice BEFORE that.
 # Known units only: the sizes of the unit's own animation files must be the ones of a software version whose picture
 # format fits. All checks come before the first write. Record on the card: bootanim/recordN.txt
 CARD=$i
@@ -13,7 +13,7 @@ D=$CARD/bootanim
 A=$X/tsd/etc/startanim
 RW=$X/tsd/etc/persistence/esd/scripts/util_mount.sh
 RO=$X/tsd/etc/persistence/esd/scripts/util_mount_ro.sh
-NUMS="50 51 52 53 54 55"
+NUMS="50 51 52 53 54 55 56"
 OLD50=612815		# size of the first GTI | 50 file (always Dynaudio); it may be replaced and removed
 n=1
 while [ -f $D/record$n.txt ]; do n=$((n+1)); done
@@ -48,7 +48,7 @@ case "$F" in
 "792037 973514 886151 918901")	say "Software: 0367 type" ;;
 *)	say "This software version is not supported."; say "(own files: $F)"; say "Nothing changed."; end ;;
 esac
-need=3500		# KB: six files, about 2500, plus some room
+need=4000		# KB: seven files, about 3000, plus some room
 free=`df -k $A 2>/dev/null | while read a b c d e; do echo $d; done | tail -1`
 case "$free" in ""|*[!0-9]*) say "ERROR: free space not readable ($free)."; say "Nothing changed."; end ;; esac
 say "Free space: $free KB"
@@ -74,6 +74,7 @@ else
 	say "FINISHED. Next: 5F long coding byte 18"
 	say " 32 = GTI 50   33 = GTI   34 = GTD"
 	say " 35 = R        36 = Welcome   37 = Passat"
+	say " 38 = Audi"
 	say "Write down the old value first."
 fi
 end
