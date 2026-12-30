@@ -9,6 +9,8 @@ the ones the unit already has. No factory file is overwritten.
 - **Passat is a custom one too:** the MIB3 GTD scene with PASSAT lettering in place of GTD. Not a factory animation.
 - **Audi is a custom one as well:** the red MIB3 GTI scene with the Audi rings in place of the VW sign and the red Audi
   lettering in place of GTI. Not a factory animation.
+  **Only for people who fitted a VW Composition Media or Discover Media (MIB2 Standard, PQ) in their Audi**, for example
+  an Audi A3 8P. It does not work on Audi's own factory units (MMI). See [Which units](#which-units) for the software.
 
 > **You do this at your own risk.** The author is not responsible for any damage to your unit, your car or anything else.
 > There is no warranty of any kind. If you are not sure what you are doing, do not install it.
@@ -34,7 +36,7 @@ Dynaudio, Fender or none, from its own sound brand setting.
 | 35 | 53 | R, outline logo (blue), from MIB3 |
 | 36 | 54 | Welcome to Volkswagen (white), from MIB3 |
 | 37 | 55 | Passat (white), custom |
-| 38 | 56 | Audi (red), custom |
+| 38 | 56 | Audi (red), custom, for an Audi with a fitted VW unit |
 
 Each one ends with the sound logo the unit is set to: Fender, Dynaudio, or none (then the badge stays). That setting is
 not in the 5F long coding. It only changes the picture here, these files do not touch the sound.
