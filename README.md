@@ -7,6 +7,11 @@ the ones the unit already has. No factory file is overwritten.
 - **GTI | 50 is a custom one, made for this project.** It uses the MIB3 GTI scene with our own GTI | 50 badge. It is not a
   factory animation: we have not found it in any VW software, so you will not get it anywhere else.
 
+> **You do this at your own risk.** The author is not responsible for any damage to your unit, your car or anything else.
+> There is no warranty of any kind. If you are not sure what you are doing, do not install it.
+>
+> Not affiliated with Volkswagen AG, TechniSat, Fender or Dynaudio.
+
 ## Preview
 
 <p align="center">
@@ -28,8 +33,6 @@ Dynaudio, Fender or none, from its own sound brand setting.
 
 Each one ends with the sound logo the unit is set to: Fender, Dynaudio, or none (then the badge stays). That setting is
 not in the 5F long coding. It only changes the picture here, these files do not touch the sound.
-
-**Not affiliated with Volkswagen AG, TechniSat, Fender or Dynaudio. You do this at your own risk.**
 
 ## Which units
 
