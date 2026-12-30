@@ -83,5 +83,9 @@ Do step 1 first. If the file is missing while its number is still coded, the uni
 - `gif/`: the preview above, made from the `.boot` files
 - `src/`: the programs that built the animations from the start pictures
 
-The pictures and logos belong to their owners (Volkswagen, Audi, Fender, Dynaudio). They come from VW group software and are
-not covered by any licence of this project.
+## License
+
+MIT, see [LICENSE](LICENSE). It covers this project's own scripts and programs (`src/`, `bootanim/bootanim.sh`, `toolbox_*.sh`) and this text.
+
+It does not cover the pictures and logos in the `.boot` files and the preview. They belong to their owners (Volkswagen, Audi,
+Fender, Dynaudio) and come from VW group software.
