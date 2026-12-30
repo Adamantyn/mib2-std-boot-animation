@@ -81,11 +81,10 @@ Do step 1 first. If the file is missing while its number is still coded, the uni
 - `toolbox_bootanim_add.sh`, `toolbox_bootanim_remove.sh`: the two card entries
 - `bootanim/`: the script and the seven animations; a record of every run is written here (`recordN.txt`)
 - `gif/`: the preview above, made from the `.boot` files
-- `src/`: the programs that built the animations from the start pictures
 
 ## License
 
-MIT, see [LICENSE](LICENSE). It covers this project's own scripts and programs (`src/`, `bootanim/bootanim.sh`, `toolbox_*.sh`) and this text.
+MIT, see [LICENSE](LICENSE). It covers this project's own scripts (`bootanim/bootanim.sh`, `toolbox_*.sh`) and this text.
 
 It does not cover the pictures and logos in the `.boot` files and the preview. They belong to their owners (Volkswagen, Audi,
 Fender, Dynaudio) and come from VW group software.
