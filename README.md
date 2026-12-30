@@ -69,7 +69,6 @@ Do step 1 first. If the file is missing while its number is still coded, the uni
 - `toolbox_bootanim_add.sh`, `toolbox_bootanim_remove.sh`: the two card entries
 - `bootanim/`: the script and the five animations; a record of every run is written here (`recordN.txt`)
 - `gif/`: the preview above, made from the `.boot` files
-- `docs/`: a page to choose the animation and sound logo yourself; download the folder and open `docs/index.html`
 - `src/`: the programs that built the animations from the start pictures
 
 The pictures and logos belong to their owners (Volkswagen, Fender, Dynaudio). They come from VW group software and are
