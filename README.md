@@ -35,8 +35,8 @@ not in the 5F long coding. It only changes the picture here, these files do not 
 
 | Unit software | State |
 |---|---|
-| 0478 | all five ran on a real unit (US PQ 0478) that shows no sound logo. The Fender and Dynaudio endings of these files have only run in an emulator |
-| 0605 | emulator only |
+| 0605 | **tested on a real unit** (US PQ 0605), with a sound brand set: the sound logo at the end shows clean |
+| 0478 | **tested on a real unit** (US PQ 0478), all five, with no sound brand set: the badge stays |
 | 0480, 0604 | same factory animations and picture format, never tried |
 | 0367 | same picture format, never tried |
 | 0138, 0253, 0516, radio without navigation or app screen (stdRadio) | not supported, the script refuses |
