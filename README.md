@@ -5,32 +5,119 @@ the ones the unit already has. No factory file is overwritten.
 
 ## Choose one to watch
 
-<p align="center">
-<kbd>&nbsp;&#9654;&nbsp;<b>GTI | 50</b>&nbsp;</kbd>
-&nbsp;
-<a href="view/gti_dynaudio.md"><kbd>&nbsp;GTI&nbsp;</kbd></a>
-&nbsp;
-<a href="view/gtd_dynaudio.md"><kbd>&nbsp;GTD&nbsp;</kbd></a>
-&nbsp;
-<a href="view/r_dynaudio.md"><kbd>&nbsp;R&nbsp;</kbd></a>
-&nbsp;
-<a href="view/welcome_dynaudio.md"><kbd>&nbsp;Welcome&nbsp;</kbd></a>
-</p>
-<p align="center">
-Sound logo:
-&nbsp;
-<kbd>&nbsp;&#9745;&nbsp;<b>Dynaudio</b>&nbsp;</kbd>
-&nbsp;
-<a href="view/gti50_fender.md"><kbd>&nbsp;&#9744;&nbsp;Fender&nbsp;</kbd></a>
-&nbsp;
-<a href="view/gti50_none.md"><kbd>&nbsp;&#9744;&nbsp;None&nbsp;</kbd></a>
-</p>
-<p align="center">
-<img src="gif/gti50_dynaudio.gif" width="640" alt="GTI | 50 start animation, sound logo: Dynaudio">
-</p>
-<p align="center">5F coding byte 18 = <b>32</b> (hex)</p>
+Click a name, then the sound logo. The picture opens right here and the one before closes.
 
-The sound logo is picked by the unit itself, from its own sound brand setting. The boxes here only change the preview.
+<table>
+<tr>
+<td valign="top" nowrap>
+<details name="animation" open>
+<summary><kbd>&nbsp;<b>GTI&nbsp;|&nbsp;50</b>&nbsp;</kbd></summary>
+<p>5F coding byte 18 = <b>32</b> (hex)<br>Sound logo:</p>
+<details name="sound-gti50" open>
+<summary><kbd>&nbsp;Dynaudio&nbsp;</kbd></summary>
+<br>
+<img src="gif/gti50_dynaudio.gif" width="390" alt="GTI | 50 start animation, sound logo: Dynaudio">
+</details>
+<details name="sound-gti50">
+<summary><kbd>&nbsp;Fender&nbsp;</kbd></summary>
+<br>
+<img src="gif/gti50_fender.gif" width="390" alt="GTI | 50 start animation, sound logo: Fender">
+</details>
+<details name="sound-gti50">
+<summary><kbd>&nbsp;None&nbsp;</kbd></summary>
+<br>
+<img src="gif/gti50_none.gif" width="390" alt="GTI | 50 start animation, sound logo: None">
+</details>
+</details>
+</td>
+<td valign="top" nowrap>
+<details name="animation">
+<summary><kbd>&nbsp;<b>GTI</b>&nbsp;</kbd></summary>
+<p>5F coding byte 18 = <b>33</b> (hex)<br>Sound logo:</p>
+<details name="sound-gti" open>
+<summary><kbd>&nbsp;Dynaudio&nbsp;</kbd></summary>
+<br>
+<img src="gif/gti_dynaudio.gif" width="390" alt="GTI start animation, sound logo: Dynaudio">
+</details>
+<details name="sound-gti">
+<summary><kbd>&nbsp;Fender&nbsp;</kbd></summary>
+<br>
+<img src="gif/gti_fender.gif" width="390" alt="GTI start animation, sound logo: Fender">
+</details>
+<details name="sound-gti">
+<summary><kbd>&nbsp;None&nbsp;</kbd></summary>
+<br>
+<img src="gif/gti_none.gif" width="390" alt="GTI start animation, sound logo: None">
+</details>
+</details>
+</td>
+<td valign="top" nowrap>
+<details name="animation">
+<summary><kbd>&nbsp;<b>GTD</b>&nbsp;</kbd></summary>
+<p>5F coding byte 18 = <b>34</b> (hex)<br>Sound logo:</p>
+<details name="sound-gtd" open>
+<summary><kbd>&nbsp;Dynaudio&nbsp;</kbd></summary>
+<br>
+<img src="gif/gtd_dynaudio.gif" width="390" alt="GTD start animation, sound logo: Dynaudio">
+</details>
+<details name="sound-gtd">
+<summary><kbd>&nbsp;Fender&nbsp;</kbd></summary>
+<br>
+<img src="gif/gtd_fender.gif" width="390" alt="GTD start animation, sound logo: Fender">
+</details>
+<details name="sound-gtd">
+<summary><kbd>&nbsp;None&nbsp;</kbd></summary>
+<br>
+<img src="gif/gtd_none.gif" width="390" alt="GTD start animation, sound logo: None">
+</details>
+</details>
+</td>
+<td valign="top" nowrap>
+<details name="animation">
+<summary><kbd>&nbsp;<b>R</b>&nbsp;</kbd></summary>
+<p>5F coding byte 18 = <b>35</b> (hex)<br>Sound logo:</p>
+<details name="sound-r" open>
+<summary><kbd>&nbsp;Dynaudio&nbsp;</kbd></summary>
+<br>
+<img src="gif/r_dynaudio.gif" width="390" alt="R start animation, sound logo: Dynaudio">
+</details>
+<details name="sound-r">
+<summary><kbd>&nbsp;Fender&nbsp;</kbd></summary>
+<br>
+<img src="gif/r_fender.gif" width="390" alt="R start animation, sound logo: Fender">
+</details>
+<details name="sound-r">
+<summary><kbd>&nbsp;None&nbsp;</kbd></summary>
+<br>
+<img src="gif/r_none.gif" width="390" alt="R start animation, sound logo: None">
+</details>
+</details>
+</td>
+<td valign="top" nowrap>
+<details name="animation">
+<summary><kbd>&nbsp;<b>Welcome</b>&nbsp;</kbd></summary>
+<p>5F coding byte 18 = <b>36</b> (hex)<br>Sound logo:</p>
+<details name="sound-welcome" open>
+<summary><kbd>&nbsp;Dynaudio&nbsp;</kbd></summary>
+<br>
+<img src="gif/welcome_dynaudio.gif" width="390" alt="Welcome start animation, sound logo: Dynaudio">
+</details>
+<details name="sound-welcome">
+<summary><kbd>&nbsp;Fender&nbsp;</kbd></summary>
+<br>
+<img src="gif/welcome_fender.gif" width="390" alt="Welcome start animation, sound logo: Fender">
+</details>
+<details name="sound-welcome">
+<summary><kbd>&nbsp;None&nbsp;</kbd></summary>
+<br>
+<img src="gif/welcome_none.gif" width="390" alt="Welcome start animation, sound logo: None">
+</details>
+</details>
+</td>
+</tr>
+</table>
+
+The sound logo is picked by the unit itself, from its own sound brand setting. The choice here only changes the preview.
 
 ## The five animations
 
@@ -84,7 +171,7 @@ Do step 1 first. If the file is missing while its number is still coded, the uni
 
 - `toolbox_bootanim_add.sh`, `toolbox_bootanim_remove.sh`: the two card entries
 - `bootanim/`: the script and the five animations; a record of every run is written here (`recordN.txt`)
-- `gif/`, `view/`: the previews above, made from the `.boot` files, and one page per choice
+- `gif/`: the previews above, made from the `.boot` files
 - `src/`: the programs that built the animations from the start pictures
 
 The pictures and logos belong to their owners (Volkswagen, Fender, Dynaudio). They come from VW group software and are
