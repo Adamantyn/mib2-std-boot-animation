@@ -3,6 +3,10 @@
 Five start animations in the newer VW look for the **MIB2 Standard** head unit (*TechniSat MST2*, PQ), added **beside**
 the ones the unit already has. No factory file is overwritten.
 
+- **GTI, GTD, R and Welcome are ported from MIB3**, the newer VW head unit, and rebuilt to run on the MIB2 Standard.
+- **GTI | 50 is a custom one, made for this project.** It uses the MIB3 GTI scene with our own GTI | 50 badge. It is not a
+  factory animation: we have not found it in any VW software, so you will not get it anywhere else.
+
 ## Preview
 
 <p align="center">
@@ -16,11 +20,11 @@ Dynaudio, Fender or none, from its own sound brand setting.
 
 | 5F coding byte 18 (hex) | Number | Animation |
 |---|---|---|
-| 32 | 50 | GTI \| 50 (red) |
-| 33 | 51 | GTI (red) |
-| 34 | 52 | GTD (white) |
-| 35 | 53 | R, outline logo (blue) |
-| 36 | 54 | Welcome to Volkswagen (white) |
+| 32 | 50 | GTI \| 50 (red), custom |
+| 33 | 51 | GTI (red), from MIB3 |
+| 34 | 52 | GTD (white), from MIB3 |
+| 35 | 53 | R, outline logo (blue), from MIB3 |
+| 36 | 54 | Welcome to Volkswagen (white), from MIB3 |
 
 Each one ends with the sound logo the unit is set to: Fender, Dynaudio, or none (then the badge stays). That setting is
 not in the 5F long coding. It only changes the picture here, these files do not touch the sound.
