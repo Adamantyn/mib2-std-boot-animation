@@ -1,11 +1,12 @@
 # MIB2 Standard extra start animations
 
-Five start animations in the newer VW look for the **MIB2 Standard** head unit (*TechniSat MST2*, PQ), added **beside**
+Six start animations in the newer VW look for the **MIB2 Standard** head unit (*TechniSat MST2*, PQ), added **beside**
 the ones the unit already has. No factory file is overwritten.
 
 - **GTI, GTD, R and Welcome are ported from MIB3**, the newer VW head unit, and rebuilt to run on the MIB2 Standard.
 - **GTI | 50 is a custom one, made for this project.** It uses the MIB3 GTI scene with our own GTI | 50 badge. It is not a
   factory animation: we have not found it in any VW software, so you will not get it anywhere else.
+- **Passat is a custom one too:** the MIB3 GTD scene with PASSAT lettering in place of GTD. Not a factory animation.
 
 > **You do this at your own risk.** The author is not responsible for any damage to your unit, your car or anything else.
 > There is no warranty of any kind. If you are not sure what you are doing, do not install it.
@@ -15,13 +16,13 @@ the ones the unit already has. No factory file is overwritten.
 ## Preview
 
 <p align="center">
-<img src="gif/all.gif" width="800" alt="All five start animations one after another: GTI | 50, GTI, GTD, R, Welcome, with the Dynaudio, Fender or no sound logo at the end">
+<img src="gif/all.gif" width="800" alt="All six start animations one after another: GTI | 50, GTI, GTD, R, Welcome, Passat, with the Dynaudio, Fender or no sound logo at the end">
 </p>
 
-All five play one after another, with the different endings. Every animation has all three endings: the unit itself picks
+All six play one after another, with the different endings. Every animation has all three endings: the unit itself picks
 Dynaudio, Fender or none, from its own sound brand setting.
 
-## The five animations
+## The six animations
 
 | 5F coding byte 18 (hex) | Number | Animation |
 |---|---|---|
@@ -30,6 +31,7 @@ Dynaudio, Fender or none, from its own sound brand setting.
 | 34 | 52 | GTD (white), from MIB3 |
 | 35 | 53 | R, outline logo (blue), from MIB3 |
 | 36 | 54 | Welcome to Volkswagen (white), from MIB3 |
+| 37 | 55 | Passat (white), custom |
 
 Each one ends with the sound logo the unit is set to: Fender, Dynaudio, or none (then the badge stays). That setting is
 not in the 5F long coding. It only changes the picture here, these files do not touch the sound.
@@ -38,11 +40,13 @@ not in the 5F long coding. It only changes the picture here, these files do not 
 
 | Unit software | State |
 |---|---|
-| 0605 | **tested on a real unit** (US PQ 0605), with a sound brand set: the sound logo at the end shows clean |
-| 0478 | **tested on a real unit** (US PQ 0478), all five, with no sound brand set: the badge stays |
+| 0605 | **tested on a real unit** (US PQ 0605), numbers 50 to 54, with a sound brand set: the sound logo at the end shows clean |
+| 0478 | **tested on a real unit** (US PQ 0478), numbers 50 to 54, with no sound brand set: the badge stays |
 | 0480, 0604 | same factory animations and picture format, never tried |
 | 0367 | same picture format, never tried |
 | 0138, 0253, 0516, radio without navigation or app screen (stdRadio) | not supported, the script refuses |
+
+Number 55 (Passat) is new and has run in the emulator only so far, not on a real unit.
 
 The script recognises the software by the sizes of the unit's own animation files and changes nothing on any other.
 
@@ -63,14 +67,14 @@ To change to another one, repeat steps 3 and 4. The card is not needed for that.
 ## Undo
 
 1. Set byte 18 back to its old value, restart, leave the unit on for 5 minutes, restart. The factory animation is back.
-2. Then run `toolbox_bootanim_remove.sh` as `toolbox.sh`. It takes the five files away.
+2. Then run `toolbox_bootanim_remove.sh` as `toolbox.sh`. It takes the six files away.
 
 Do step 1 first. If the file is missing while its number is still coded, the unit keeps showing the last stored animation.
 
 ## Folder
 
 - `toolbox_bootanim_add.sh`, `toolbox_bootanim_remove.sh`: the two card entries
-- `bootanim/`: the script and the five animations; a record of every run is written here (`recordN.txt`)
+- `bootanim/`: the script and the six animations; a record of every run is written here (`recordN.txt`)
 - `gif/`: the preview above, made from the `.boot` files
 - `src/`: the programs that built the animations from the start pictures
 
