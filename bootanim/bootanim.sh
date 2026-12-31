@@ -15,13 +15,14 @@ RW=$X/tsd/etc/persistence/esd/scripts/util_mount.sh
 RO=$X/tsd/etc/persistence/esd/scripts/util_mount_ro.sh
 NUMS="50 51 52 53 54 55 56 57 58"
 OLD50=612815		# size of the first GTI | 50 file (always Dynaudio); it may be replaced and removed
+OLD53=360454		# size of the earlier R file (outline logo); it may be replaced and removed
 n=1
 while [ -f $D/record$n.txt ]; do n=$((n+1)); done
 R=$D/record$n.txt
 say() { echo "$*"; echo "$*" >> $R; }
 end() { ls -l $A >> $R 2>&1; sync; exit 0; }
 size() { ls -l $1 2>/dev/null | while read m l u g s rest; do echo $s; done; }
-ours() { cmp -s $A/startup_$1.boot $D/startup_$1.boot && return 0; [ $1 = 50 ] && [ "`size $A/startup_50.boot`" = $OLD50 ]; }
+ours() { cmp -s $A/startup_$1.boot $D/startup_$1.boot && return 0; [ $1 = 50 ] && [ "`size $A/startup_50.boot`" = $OLD50 ] && return 0; [ $1 = 53 ] && [ "`size $A/startup_53.boot`" = $OLD53 ]; }
 date > $R
 say "Start animations: $1"
 case "$1" in add|remove) ;; *) say "ERROR: add or remove expected."; say "Nothing changed."; end ;; esac

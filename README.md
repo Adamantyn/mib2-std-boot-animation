@@ -35,7 +35,7 @@ Dynaudio, Fender or none, from its own sound brand setting.
 | 32 | 50 | GTI \| 50 (red), custom |
 | 33 | 51 | GTI (red), from MIB3 |
 | 34 | 52 | GTD (white), from MIB3 |
-| 35 | 53 | R, outline logo (blue), from MIB3 |
+| 35 | 53 | R, filled logo (blue), MIB3 scene |
 | 36 | 54 | Welcome to Volkswagen (white), from MIB3 |
 | 37 | 55 | Passat (white), custom |
 | 38 | 56 | Audi (red), custom, for an Audi with a fitted VW unit |
@@ -56,6 +56,8 @@ not in the 5F long coding. It only changes the picture here, these files do not 
 | 0138, 0253, 0516, radio without navigation or app screen (stdRadio) | not supported, the script refuses |
 
 Numbers 55 (Passat), 56 (Audi), 57 (CC) and 58 (R36) are new and have run in the emulator only so far, not on a real unit.
+Number 53 (R) now has the filled logo; the real-unit tests were done with the earlier outline logo, the filled one has run
+in the emulator only. A unit that has the earlier R gets the new one when you run add again.
 
 The script recognises the software by the sizes of the unit's own animation files and changes nothing on any other.
 
